@@ -1,0 +1,22 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.playwright-cli/
+
+# Local secrets, environments, caches and AI Studio working files
+.aistudio/
+.firebase/
+*.env
+!.env.example
+backend/.env
+frontend/.env

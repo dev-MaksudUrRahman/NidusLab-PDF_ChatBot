@@ -1,0 +1,6 @@
+{
+  "name": "NidusLab Intelligence",
+  "description": "AI research assistant and PDF intelligence chatbot grounded in Machine Learning Essentials, featuring a 3D Knowledge Sphere, Python RAG backend, document analysis, and Google Drive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

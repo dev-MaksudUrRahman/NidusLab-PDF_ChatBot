@@ -1,0 +1,5 @@
+# Optional semantic retrieval stack. Install after requirements.txt if desired.
+-r requirements.txt
+sentence-transformers>=3.3.0
+faiss-cpu>=1.9.0
+rank-bm25>=0.2.2
